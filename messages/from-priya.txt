@@ -1,0 +1,23 @@
+From: Priya Shah, head of customer content
+To: the web team
+Date: Monday 12 June 2023, 9:41
+Subject: old stamps, everything from this morning
+
+Hi all,
+
+Notes from the planning, as promised, sorry it's a bit of a dump.
+
+Calls about old stamps are up again: people still don't know what happens on 31 July. The policy is final, it's in notes/policy.md, Legal signed it last Monday.
+
+What we need on the stamps page:
+
+- The old stamps section. What stops on 31 July, which stamps are fine (Christmas and the picture ones, people keep asking), and how to swap: the normal form, and the bulk one over £200 with Special Delivery. We said 5 points. The agent already made a branch for it last week, agent/old-stamps, nobody has looked at it yet.
+- What happens to a letter with an old stamp from 1 August: the £1.10, the Fee to Pay card, and the three ways to pay. 2 points.
+- A line at the top with the date of the last update, so people know the page is current. 1 point, two minutes really.
+- Wales wants the page in Welsh. 5 points. Not before the English one is right.
+- Post Office counters asked for a printable A4 poster of the section. 3 points, nice to have.
+
+We do about 8 points a week (7, 9 and 8 on the last three), and the old stamps and the surcharge are what people call about. Can you set up the board and get going? I'll check the preview before anything goes live, I don't want another "stamps are worthless" headline.
+
+Thanks!
+Priya
